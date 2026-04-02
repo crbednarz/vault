@@ -6,7 +6,7 @@
 
 ----
 
-- Website: [developer.hashicorp.com/vault](https://developer.hashicorp.com/vault)
+- Websit: [developer.hashicorp.com/vault](https://developer.hashicorp.com/vault)
 - Announcement list: [Google Groups](https://groups.google.com/group/hashicorp-announce)
 - Discussion forum: [Discuss](https://discuss.hashicorp.com/c/vault)
 - Documentation: [https://developer.hashicorp.com/vault/docs](https://developer.hashicorp.com/vault/docs)
